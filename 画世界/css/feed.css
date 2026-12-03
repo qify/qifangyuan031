@@ -4,6 +4,16 @@
 */
 .feed-page { background: #fff; }
 
+/* 顶部导航：推荐/关注/订阅 三个 Tab 水平居中、均匀分布（关注位于屏幕正中） */
+.feed-page .top-tabs {
+  justify-content: center;
+  gap: 40px;
+  padding: 12px 14px;
+}
+.feed-page .top-tabs .tab {
+  text-align: center;
+}
+
 /* 动态卡片：用户信息 → 图片 → 文案（图下）→ 操作栏 */
 .post { padding: 0 0 14px; border-bottom: 10px solid #f5f6f7; }
 .post:last-child { border-bottom: none; }
