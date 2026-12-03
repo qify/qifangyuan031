@@ -1,4 +1,14 @@
 <!DOCTYPE html>
+<!--
+  作者：齐方圆
+  学号：24001011031
+  建立时间：2026-10-29
+  使用模型：Kimi-K3.1-Pro
+  功能名称：画世界 · 发现/动态页
+  功能简介：画世界 App 的发现（关注）信息流页面。顶部为推荐 / 关注 / 订阅三个导航 Tab，
+            每条动态包含左侧头像与右侧两行用户信息（昵称、发布时间），作品图片在上方、
+            文案标题与描述在图片下方，右上角不显示搜索放大镜。
+-->
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -10,26 +20,28 @@
 </head>
 <body>
   <div class="feed-page main">
-    <!-- 顶部导航：返回 + 标题 + 搜索 -->
-    <header class="nav-bar">
-      <a class="nav-back" href="index_qfy.html">‹</a>
-      <span class="nav-title">关注</span>
-      <a class="nav-action hjicon hjicon-search" href="search.html" ></a>
+    <!-- 顶部导航：推荐 / 关注 / 订阅 三个 Tab，关注高亮 -->
+    <header class="top-tabs">
+      <a class="tab" href="index_qfy.html">推荐</a>
+      <a class="tab active" href="feed_qfy.html">关注</a>
+      <a class="tab" href="latest.html">订阅</a>
     </header>
 
-    <!-- 动态一：上大图下文 -->
+    <!-- 动态一：头像 + 两行信息 → 图片 → 文案（图下） -->
     <article class="post">
       <div class="post-user">
         <span class="avatar ph" style="background:#e2b3a0"></span>
-        <span class="name">梓秋不画万圣节Happy</span>
-        <span class="time">2小时前</span>
+        <div class="user-meta">
+          <span class="name">梓秋不画万圣节Happy</span>
+          <span class="time">2小时前</span>
+        </div>
+      </div>
+      <div class="post-imgs">
+        <div class="img ph" style="height:300px;background-image:url(img/feed1.jpg)"></div>
       </div>
       <div class="post-body">
         <p class="post-title">关于我们！（含大量文字）</p>
         <p class="post-desc">最新两章展示。前面还有画风/人物介绍，欢迎查看～</p>
-      </div>
-      <div class="post-imgs">
-        <div class="img ph" style="height:300px;background-image:url(img/feed1.jpg)"></div>
       </div>
       <div class="post-foot">
         <span>♡ 12</span>
@@ -42,14 +54,16 @@
     <article class="post">
       <div class="post-user">
         <span class="avatar ph" style="background:#a0c8e2"></span>
-        <span class="name">松浦</span>
-        <span class="time">昨天 23:41</span>
-      </div>
-      <div class="post-body">
-        <p class="post-title">「咔嚓。今天的随手拍」</p>
+        <div class="user-meta">
+          <span class="name">松浦</span>
+          <span class="time">昨天 23:41</span>
+        </div>
       </div>
       <div class="post-imgs">
         <div class="img ph" style="height:260px;background-image:url(img/feed2.jpg)"></div>
+      </div>
+      <div class="post-body">
+        <p class="post-title">「咔嚓。今天的随手拍」</p>
       </div>
       <div class="post-foot">
         <span>♡ 89</span>
@@ -62,15 +76,17 @@
     <article class="post">
       <div class="post-user">
         <span class="avatar ph" style="background:#c8b8e2"></span>
-        <span class="name">凌波不过横塘路</span>
-        <span class="time">昨天 20:18</span>
+        <div class="user-meta">
+          <span class="name">凌波不过横塘路</span>
+          <span class="time">昨天 20:18</span>
+        </div>
+      </div>
+      <div class="post-imgs">
+        <div class="img ph" style="height:280px;background-image:url(img/feed3.jpg)"></div>
       </div>
       <div class="post-body">
         <p class="post-title">「他站在岁月里」……</p>
         <p class="post-desc">临了一张，勿加急。</p>
-      </div>
-      <div class="post-imgs">
-        <div class="img ph" style="height:280px;background-image:url(img/feed3.jpg)"></div>
       </div>
       <div class="post-foot">
         <span class="like-active">♡ 233</span>
@@ -83,14 +99,16 @@
     <article class="post">
       <div class="post-user">
         <span class="avatar ph" style="background:#e2d0a0"></span>
-        <span class="name">泠洛一……</span>
-        <span class="time">10-12</span>
-      </div>
-      <div class="post-body">
-        <p class="post-title">画了一下“丁真”……</p>
+        <div class="user-meta">
+          <span class="name">泠洛一……</span>
+          <span class="time">10-12</span>
+        </div>
       </div>
       <div class="post-imgs">
         <div class="img ph" style="height:240px;background-image:url(img/feed4.jpg)"></div>
+      </div>
+      <div class="post-body">
+        <p class="post-title">画了一下“丁真”……</p>
       </div>
       <div class="post-foot">
         <span>♡ 56</span>
